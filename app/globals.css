@@ -74,10 +74,12 @@ nav:hover {
   display: flex;
   flex-direction: column;
   width: 100%;
-   padding: 0 40px;
-  padding-top: 6%;
+   padding: 0 60px;
+  padding-top: 6rem;
   gap: 4rem;
   min-height: 100vh;
+  padding-bottom: 1rem;
+
 
 
 }
@@ -103,6 +105,7 @@ nav:hover {
 @media (max-width:800) {
   .section{
     min-height: auto;
+    padding: 0 20px;
     padding-bottom: 4rem;
      gap: 2rem;
   }

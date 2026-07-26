@@ -22,8 +22,9 @@ import {
   SiCanvas,
   SiWhatsapp,
   SiGmail,
+  SiDiscord,
 } from "react-icons/si";
-import { FaJava } from "react-icons/fa";
+import { FaJava, FaLinkedin } from "react-icons/fa";
 export const SECTION_IDS = ['hero', 'aboutme', 'technologies', 'experience', 'projects', 'education'];
 
 export const DEVELOPMENT_SETUP = [
@@ -67,6 +68,8 @@ export const TECHNOLOGIES = [
     items: [
       { id: "react", label: "React", icon: <SiReact size={30} /> },
       { id: "reactNative", label: "React Native", icon: <SiReactquery size={30} /> },
+      { id: "java", label: "Java", icon: <FaJava size={30} /> },
+
       { id: "expo", label: "Expo", icon: <SiExpo size={30} /> },
       { id: "nextjs", label: "Next.js", icon: <SiNextdotjs size={30} /> },
       { id: "typescript", label: "TypeScript", icon: <SiTypescript size={30} /> },
@@ -106,7 +109,13 @@ export const SOCIALS = [
     id: "linkedin",
     label: "LinkedIn",
     url: "https://www.linkedin.com/in/jazmin-saravia-776a30189/",
-    icon: <SlSocialLinkedin size={20} />
+    icon: <FaLinkedin size={20} />
+  },
+  {
+    id: "discord",
+    label: "Discord",
+    url: "https://discord.com/users/295748056874483733",
+    icon: <SiDiscord size={20} />
   },
   {
     id: "github",
@@ -129,6 +138,7 @@ export const SOCIALS = [
 ];
 export const PROJECTS = [
   { id: 'fastingApp', tech: [<SiReactquery key={'react'} size={20} />, <SiTypescript key={'typescript'} size={20} />, <SiTailwindcss key={'tailwind'} size={20} />], repo: null, demo: null },
+  { id: 'portfolio', tech: [<SiReactquery key={'react'} size={20} />, <SiTypescript key={'typescript'} size={20} />, <SiTailwindcss key={'tailwind'} size={20} />, <SiCss key={'css'} size={20} />], repo: "https://github.com/Jazuwu00/portfolio", demo: "https://portfoliojazs.netlify.app/" },
 
   { id: 'todoApp', tech: [<SiReactquery key={'react'} size={20} />, <SiTypescript key={'typescript'} size={20} />, <SiCss key={'css'} size={20} />], repo: "https://github.com/Jazuwu00/ToDoApp", demo: null },
 
@@ -137,7 +147,10 @@ export const PROJECTS = [
   { id: 'calculator', tech: [<SiHtml5 key={"html"} size={20} />, <SiJavascript size={20} key={'javascript'} />, <SiCss key={'css'} size={20} />], repo: "https://github.com/Jazuwu00/Calculadora-", demo: "https://sprightly-bonbon-1e9808.netlify.app/" },
 ];
 
-export const EXPERIENCE = [{ id: 'khemlabs' }];
+export const EXPERIENCE = [{
+  id: 'khemlabs', "reference": "Lucio Moya ",
+  "referenceLink": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ar.linkedin.com/in/luciomf&ved=2ahUKEwiK_NDk3--VAxWqHbkGHajBOkIQFnoECB4QAQ&usg=AOvVaw3xHFHARbwjyXrmyAXML_UX"
+}];
 
 export const EDUCATION = [
   { id: 'udelaCiudad', ongoing: true },

@@ -1,12 +1,14 @@
-import React from 'react'
+import { SlSocialLinkedin } from 'react-icons/sl';
 import { EXPERIENCE } from '../data'
 import { useTranslation } from 'react-i18next';
+import Link from 'next/link';
+import { FaLinkedin } from 'react-icons/fa';
 
 function Experience() {
   const { t } = useTranslation();
 
   return (
-    <div id="experience" className="section">
+    <div id="experience" className="section text-sm md:text-base text-foreground/80">
 
       <h1 className="sectionTitle">{t('experience.title')}</h1>
 
@@ -42,6 +44,13 @@ function Experience() {
                   </li>
                 ))}
               </ul>
+              <div className='flex gap-2 items-center mt-3 text-sm'>
+                <p >{t(`experience.items.${item.id}.reference`) + ': ' + item.reference}</p>
+                <Link href={item.referenceLink}>
+                  < FaLinkedin />
+
+                </Link>
+              </div>
             </div>
           </div>
         ))}

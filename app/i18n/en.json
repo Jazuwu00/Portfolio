@@ -10,36 +10,37 @@
   "hero": {
     "greeting": "Hi there, I'm Jazmin Saravia",
     "bio": "Front-End & Mobile Developer passionate about creating intuitive, scalable, and user-focused applications.",
-    "description":"I specialize in building modern interfaces with React, React Native, and TypeScript, focusing on clean architecture, reusable components, and great user experiences.",
+    "description": "I specialize in building modern interfaces with React, React Native, and TypeScript, focusing on clean architecture, reusable components, and great user experiences.",
     "contact": "Contact me"
   },
- "aboutme": {
-  "title": "About me",
-  "description": "Front-end developer passionate about building modern, intuitive, and maintainable digital experiences. I enjoy combining clean code with thoughtful design, turning ideas into polished interfaces for both web and mobile.",
-  "seeMore": "See more",
-  "highlights": [
-    "⚛️ Building applications with React, React Native, and TypeScript",
-    "🎨 Constantly improving my UI/UX and visual design skills",
-    "🧩 Focused on reusable components, scalability, and clean architecture",
-    "🐧 Daily Linux user (CachyOS + KDE Plasma + Wayland)",
-    "🤖 Using AI to enhance research, design, and development workflows",
-    "🚀 Passionate about performance, accessibility, and user experience",
-    "📚 Always learning new technologies and best development practices"
-  ]
-},
+  "aboutme": {
+    "title": "About me",
+    "description": "Front-end developer passionate about crafting simple, intuitive, and thoughtful interfaces. I believe less is more—every detail should have a purpose. I enjoy combining development, design, and user experience to build modern products with clean code, performance, and maintainability in mind.",
+    "seeMore": "See more",
+    "highlights": [
+      "⚛️ React, React Native & TypeScript",
+      "🎨 Less is more — minimalism and personalization enthusiast",
+      "🧩 Reusable components, clean architecture, and UI/UX",
+      "🐧 Linux (CachyOS) & 🪟 Windows user",
+      "🖌️ Basic image editing and design skills",
+      "🤖 Using AI to improve research, design, and development",
+      "🐈 Cat lover, 🎮 gamer, and 📺 animated series fan",
+      "🇦🇷 Argentina <3"
+    ]
+  },
   "technologies": {
-  "title": "Technologies",
-  "subtitle": "Tools and technologies I use to build applications.",
-  "categories": {
-    "frontend": "Frontend",
-    "mobile": "Mobile Development",
-    "backend": "Backend",
-    "tools": "Tools",
-    "code":"Programming languages",
-    "design": "Design",
-    "productivity": "Productivity"
-  }
-},
+    "title": "Technologies",
+    "subtitle": "Tools and technologies I work with.",
+    "categories": {
+      "frontend": "Frontend",
+      "mobile": "Mobile Development",
+      "backend": "Backend",
+      "tools": "Tools",
+      "code": "Programming languages",
+      "design": "Design",
+      "productivity": "Productivity"
+    }
+  },
   "experience": {
     "title": "Experience",
     "items": {
@@ -53,7 +54,8 @@
           "Collaborated with designers and the backend team",
           "Wrote clean, maintainable code",
           "Continuously learned new front-end technologies"
-        ]
+        ],
+        "reference": "Reference"
       }
     }
   },
@@ -64,10 +66,13 @@
     "viewDemo": "View demo",
     "noLink": "Coming soon",
     "items": {
-     
       "todoApp": {
         "title": "To-Do App",
-        "description": "Mobile version of the to-do list, built with React Native and TypeScript. Same logic as the web app, adapted to native gestures and lists."
+        "description": "Mobile app of to-do list, built with React Native and TypeScript. Same logic as the web app, adapted to native gestures and lists."
+      },
+      "portfolio": {
+        "title": "Portfolio",
+        "description": "A simple portfolio built with react, typescript ,css and tailwind."
       },
       "fastingApp": {
         "title": "Fasting App",
@@ -85,71 +90,70 @@
         "title": "Calculator",
         "description": "A basic arithmetic calculator built with plain HTML, CSS and JavaScript."
       }
-     
     }
   },
- "education": {
-  "title": "Education",
-  "ongoing": "Ongoing",
-  "items": {
-    "udelaCiudad": {
-      "institution": "Universidad de la Ciudad",
-      "program": "Bachelor's Degree in Video Game Development and Production",
-      "description": "A degree focused on the full game development pipeline: programming, game design, art production, and project management for interactive entertainment.",
-      "period": "2026 — Present"
-    },
-    "talentoTech":{
-      "institution":"Talento tech",
-      "program": "Diseño UX/UI ",
-      "description": "Training focused on the design of user-centered experiences and interfaces. It covers user research, information architecture, strategy definition, the creation of wireframes and prototypes, the use of FigJam, and the application of artificial intelligence to support research, ideation, and solution validation.",
-            "period": "2026 — Present"
-
-    },
-    "utnBa": {
-      "institution": "National Technological University (UTN)",
-      "program": "University Expert in Full-Stack Web Development",
-      "description": "An extension program covering front-end and back-end development, databases, and deployment, built around real project work.",
-      "period": "2026"
-    },
-    "freeCodeCamp": {
-      "institution": "freeCodeCamp",
-      "program": "Responsive Web Design Certification",
-      "description": "Project-based certification covering semantic HTML, CSS, Flexbox, Grid, accessibility, and responsive layout techniques.",
-      "period": "2026"
-    },
-    "ifts16": {
-      "institution": "IFTS No. 16",
-      "program": "Higher Technician in Systems Analysis",
-      "description": "A three-year technical degree covering programming fundamentals, databases, systems analysis and design, and software project methodology.",
-      "period": "2021 — 2023"
-    },
-    "codoACodo": {
-      "institution": "Codo a Codo",
-      "program": "JavaScript Front-End",
-      "description": "Free government-backed training program (GCBA) focused on JavaScript, DOM manipulation, and building responsive interfaces from scratch.",
-      "period": "2022"
-    },
-    "baMultiplica": {
-      "institution": "BA Multiplica",
-      "program": "Advanced Excel",
-      "description": "Hands-on training in advanced spreadsheet functions, dynamic tables, and data analysis tools for professional use.",
-      "period": "2022"
+  "education": {
+    "title": "Education",
+    "subtitle": "I am constantly learning new things to improve my skills.",
+    "ongoing": "Ongoing",
+    "items": {
+      "udelaCiudad": {
+        "institution": "Universidad de la Ciudad",
+        "program": "Bachelor's Degree in Video Game Development and Production",
+        "description": "A degree focused on the full game development pipeline: programming, game design, art production, and project management for interactive entertainment.",
+        "period": "2026 — Present"
+      },
+      "talentoTech": {
+        "institution": "Talento tech",
+        "program": "Diseño UX/UI ",
+        "description": "Training focused on the design of user-centered experiences and interfaces. It covers user research, information architecture, strategy definition, the creation of wireframes and prototypes, the use of FigJam, and the application of artificial intelligence to support research, ideation, and solution validation.",
+        "period": "2026 — Present"
+      },
+      "utnBa": {
+        "institution": "National Technological University (UTN)",
+        "program": "University Expert in Full-Stack Web Development",
+        "description": "An extension program covering front-end and back-end development, databases, and deployment, built around real project work.",
+        "period": "2026"
+      },
+      "freeCodeCamp": {
+        "institution": "freeCodeCamp",
+        "program": "Responsive Web Design Certification",
+        "description": "Project-based certification covering semantic HTML, CSS, Flexbox, Grid, accessibility, and responsive layout techniques.",
+        "period": "2026"
+      },
+      "ifts16": {
+        "institution": "IFTS No. 16",
+        "program": "Higher Technician in Systems Analysis",
+        "description": "A three-year technical degree covering programming fundamentals, databases, systems analysis and design, and software project methodology.",
+        "period": "2021 — 2023"
+      },
+      "codoACodo": {
+        "institution": "Codo a Codo",
+        "program": "JavaScript Front-End",
+        "description": "Free government-backed training program (GCBA) focused on JavaScript, DOM manipulation, and building responsive interfaces from scratch.",
+        "period": "2022"
+      },
+      "baMultiplica": {
+        "institution": "BA Multiplica",
+        "program": "Advanced Excel",
+        "description": "Hands-on training in advanced spreadsheet functions, dynamic tables, and data analysis tools for professional use.",
+        "period": "2022"
+      }
     }
-  }
-},
-    "setUp":{
-    "title":"My setup",
-    "description":"Linux desktop environments",
+  },
+  "setUp": {
+    "title": "My setup",
+    "description": "see my linux desktop environments",
     "setup": {
-    "title": "🖥 Development Setup",
-    "os": "Operating System",
-    "desktop": "Desktop Environment",
-    "cpu": "Processor",
-    "gpu": "Graphics",
-    "ram": "RAM",
-    "terminal": "Terminal",
-    "editor": "Editor",
-    "workflow": "Workflow"
-  }
+      "title": "🖥 Development Setup",
+      "os": "Operating System",
+      "desktop": "Desktop Environment",
+      "cpu": "Processor",
+      "gpu": "Graphics",
+      "ram": "RAM",
+      "terminal": "Terminal",
+      "editor": "Editor",
+      "workflow": "Workflow"
+    }
   }
 }

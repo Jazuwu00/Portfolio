@@ -20,7 +20,7 @@ function SetUp() {
           <Image
             src={desktop}
             alt="Development setup"
-            className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
+            className="w-full h-auto max-h-100 object-contain lg:object-fill group-hover:scale-105 transition-transform duration-500"
             placeholder="blur"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />

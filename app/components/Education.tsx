@@ -9,6 +9,7 @@ function Education() {
     <div id="education" className="section">
       <div>
         <h1 className="sectionTitle">{t('education.title')}</h1>
+        <h2 className=' sectionSubtitle'>{t('education.subtitle')}</h2>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
