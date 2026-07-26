@@ -1,0 +1,155 @@
+{
+  "nav": {
+    "hero": "Home",
+    "aboutme": "About me",
+    "technologies": "Technologies",
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education"
+  },
+  "hero": {
+    "greeting": "Hi there, I'm Jazmin Saravia",
+    "bio": "Front-End & Mobile Developer passionate about creating intuitive, scalable, and user-focused applications.",
+    "description":"I specialize in building modern interfaces with React, React Native, and TypeScript, focusing on clean architecture, reusable components, and great user experiences.",
+    "contact": "Contact me"
+  },
+ "aboutme": {
+  "title": "About me",
+  "description": "Front-end developer passionate about building modern, intuitive, and maintainable digital experiences. I enjoy combining clean code with thoughtful design, turning ideas into polished interfaces for both web and mobile.",
+  "seeMore": "See more",
+  "highlights": [
+    "⚛️ Building applications with React, React Native, and TypeScript",
+    "🎨 Constantly improving my UI/UX and visual design skills",
+    "🧩 Focused on reusable components, scalability, and clean architecture",
+    "🐧 Daily Linux user (CachyOS + KDE Plasma + Wayland)",
+    "🤖 Using AI to enhance research, design, and development workflows",
+    "🚀 Passionate about performance, accessibility, and user experience",
+    "📚 Always learning new technologies and best development practices"
+  ]
+},
+  "technologies": {
+  "title": "Technologies",
+  "subtitle": "Tools and technologies I use to build applications.",
+  "categories": {
+    "frontend": "Frontend",
+    "mobile": "Mobile Development",
+    "backend": "Backend",
+    "tools": "Tools",
+    "code":"Programming languages",
+    "design": "Design",
+    "productivity": "Productivity"
+  }
+},
+  "experience": {
+    "title": "Experience",
+    "items": {
+      "khemlabs": {
+        "company": "Khemlabs",
+        "role": "Junior Front-End Developer",
+        "period": "September 2023 — August 2026",
+        "bullets": [
+          "Built responsive user interfaces",
+          "Fixed UI bugs and improved user experience",
+          "Collaborated with designers and the backend team",
+          "Wrote clean, maintainable code",
+          "Continuously learned new front-end technologies"
+        ]
+      }
+    }
+  },
+  "proyects": {
+    "title": "Projects",
+    "subtitle": "A selection of personal and practice work.",
+    "viewCode": "View code",
+    "viewDemo": "View demo",
+    "noLink": "Coming soon",
+    "items": {
+     
+      "todoApp": {
+        "title": "To-Do App",
+        "description": "Mobile version of the to-do list, built with React Native and TypeScript. Same logic as the web app, adapted to native gestures and lists."
+      },
+      "fastingApp": {
+        "title": "Fasting App",
+        "description": "Intermittent fasting tracker built with React Native, TypeScript and Tailwind. Timer with visual progress, fasting history and reminders."
+      },
+      "checkers": {
+        "title": "Checkers",
+        "description": "A two-player checkers game built in Java, using MySQL as the database. Supports saving/loading games and viewing the rules."
+      },
+      "ticTacToe": {
+        "title": "Tic-Tac-Toe",
+        "description": "Tic-tac-toe built in Java with MySQL persistence. Play against a bot, check stats, and switch the interface language."
+      },
+      "calculator": {
+        "title": "Calculator",
+        "description": "A basic arithmetic calculator built with plain HTML, CSS and JavaScript."
+      }
+     
+    }
+  },
+ "education": {
+  "title": "Education",
+  "ongoing": "Ongoing",
+  "items": {
+    "udelaCiudad": {
+      "institution": "Universidad de la Ciudad",
+      "program": "Bachelor's Degree in Video Game Development and Production",
+      "description": "A degree focused on the full game development pipeline: programming, game design, art production, and project management for interactive entertainment.",
+      "period": "2026 — Present"
+    },
+    "talentoTech":{
+      "institution":"Talento tech",
+      "program": "Diseño UX/UI ",
+      "description": "Training focused on the design of user-centered experiences and interfaces. It covers user research, information architecture, strategy definition, the creation of wireframes and prototypes, the use of FigJam, and the application of artificial intelligence to support research, ideation, and solution validation.",
+            "period": "2026 — Present"
+
+    },
+    "utnBa": {
+      "institution": "National Technological University (UTN)",
+      "program": "University Expert in Full-Stack Web Development",
+      "description": "An extension program covering front-end and back-end development, databases, and deployment, built around real project work.",
+      "period": "2026"
+    },
+    "freeCodeCamp": {
+      "institution": "freeCodeCamp",
+      "program": "Responsive Web Design Certification",
+      "description": "Project-based certification covering semantic HTML, CSS, Flexbox, Grid, accessibility, and responsive layout techniques.",
+      "period": "2026"
+    },
+    "ifts16": {
+      "institution": "IFTS No. 16",
+      "program": "Higher Technician in Systems Analysis",
+      "description": "A three-year technical degree covering programming fundamentals, databases, systems analysis and design, and software project methodology.",
+      "period": "2021 — 2023"
+    },
+    "codoACodo": {
+      "institution": "Codo a Codo",
+      "program": "JavaScript Front-End",
+      "description": "Free government-backed training program (GCBA) focused on JavaScript, DOM manipulation, and building responsive interfaces from scratch.",
+      "period": "2022"
+    },
+    "baMultiplica": {
+      "institution": "BA Multiplica",
+      "program": "Advanced Excel",
+      "description": "Hands-on training in advanced spreadsheet functions, dynamic tables, and data analysis tools for professional use.",
+      "period": "2022"
+    }
+  }
+},
+    "setUp":{
+    "title":"My setup",
+    "description":"Linux desktop environments",
+    "setup": {
+    "title": "🖥 Development Setup",
+    "os": "Operating System",
+    "desktop": "Desktop Environment",
+    "cpu": "Processor",
+    "gpu": "Graphics",
+    "ram": "RAM",
+    "terminal": "Terminal",
+    "editor": "Editor",
+    "workflow": "Workflow"
+  }
+  }
+}

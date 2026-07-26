@@ -1,0 +1,154 @@
+{
+  "nav": {
+    "hero": "Inicio",
+    "aboutme": "Sobre mí",
+    "technologies": "Tecnologías",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "education": "Educación"
+  },
+  "hero": {
+    "greeting": "Hola, soy Jazmin 👋",
+    "bio": "Construyo interfaces que la gente realmente disfruta usar. Front-end de día, jugadora de videojuegos y devoradora de películas el resto del tiempo.\n\nActualmente metida en Next.js, React Native y en aprender todo lo que pueda sobre desarrollo de videojuegos.",
+    "contact": "Hablemos"
+  },
+  "aboutme": {
+  "title": "Sobre mí",
+  "description": "Desarrolladora Front-End apasionada por crear experiencias digitales modernas, intuitivas y mantenibles. Disfruto combinar código limpio con un buen diseño para transformar ideas en interfaces cuidadas, tanto para web como para aplicaciones móviles.",
+  "seeMore": "Ver más",
+  "highlights": [
+    "⚛️ Desarrollo aplicaciones con React, React Native y TypeScript",
+    "🎨 En constante aprendizaje de UI/UX y diseño de interfaces",
+    "🧩 Enfocada en componentes reutilizables, arquitectura limpia y escalabilidad",
+    "🐧 Trabajo diariamente en Linux (CachyOS + KDE Plasma + Wayland)",
+    "🤖 Integro Inteligencia Artificial para investigar, diseñar y desarrollar",
+    "🚀 Me interesa el rendimiento, la accesibilidad y la experiencia de usuario",
+    "📚 Disfruto aprender nuevas tecnologías y mejorar continuamente mis proyectos"
+  ]
+},
+  "technologies": {
+    "title": "Tecnologías",
+    "subtitle": "Herramientas y tecnologías que utilizo para crear aplicaciones.",
+    "categories": {
+      "frontend": "Frontend",
+      "mobile": "Mobile Development",
+      "code": "Lenguajes de programación",
+      "backend": "Backend",
+      "tools": "Herramientas",
+      "design": "Diseño",
+      "productivity": "Productividad"
+    }
+  },
+  "experience": {
+    "title": "Experiencia",
+    "items": {
+      "khemlabs": {
+        "company": "Khemlabs",
+        "role": "Desarrolladora Front-End Junior",
+        "period": "Septiembre 2023 — Agosto 2026",
+        "bullets": [
+          "Construcción de interfaces de usuario responsive",
+          "Corrección de bugs de UI y mejoras de experiencia de usuario",
+          "Colaboración con diseñadores y equipo backend",
+          "Escritura de código limpio y mantenible",
+          "Aprendizaje continuo de nuevas tecnologías front-end"
+        ]
+      }
+    }
+  },
+  "proyects": {
+    "title": "Proyectos",
+    "subtitle": "Una selección de trabajos personales y de práctica.",
+    "viewCode": "Ver código",
+    "viewDemo": "Ver demo",
+    "noLink": "Próximamente",
+    "items": {
+     
+      "todoApp": {
+        "title": "To-Do App",
+        "description": "Versión móvil de la lista de tareas, construida con React Native y TypeScript. Misma lógica que la web, adaptada a gestos y listas nativas."
+      },
+      "fastingApp": {
+        "title": "Fasting App",
+        "description": "App de seguimiento de ayuno intermitente con React Native, TypeScript y Tailwind. Temporizador con progreso visual, historial de ayunos y recordatorios."
+      },
+      "checkers": {
+        "title": "Damas (Checkers)",
+        "description": "Juego de damas de dos jugadores hecho en Java, con MySQL como base de datos. Permite guardar y cargar partidas, y consultar las reglas."
+      },
+      "ticTacToe": {
+        "title": "Tres en Raya",
+        "description": "Tres en raya en Java con persistencia en MySQL. Se puede jugar contra un bot, ver estadísticas y cambiar el idioma."
+      },
+      "calculator": {
+        "title": "Calculadora",
+        "description": "Calculadora de operaciones básicas construida con HTML, CSS y JavaScript puro."
+      }
+     
+    }
+  },
+  "education": {
+  "title": "Educación",
+  "ongoing": "En curso",
+  "items": {
+    "udelaCiudad": {
+      "institution": "Universidad de la Ciudad",
+      "program": "Licenciatura en Desarrollo y Producción de Videojuegos",
+      "description": "Carrera enfocada en todo el pipeline de desarrollo de videojuegos: programación, diseño de juego, producción artística y gestión de proyectos interactivos.",
+      "period": "2026 — Presente"
+    },
+     "talentoTech":{
+      "institution":"Talento tech",
+      "program": "Diseño UX/UI ",
+      "description": "Formación enfocada en el diseño de experiencias e interfaces centradas en el usuario. Incluye investigación de usuarios, arquitectura de la información, definición de estrategias, creación de wireframes y prototipos, uso de FigJam y aplicación de Inteligencia Artificial para apoyar la investigación, ideación y validación de soluciones.",
+            "period": "2026 — Present"
+
+    },
+    "utnBa": {
+      "institution": "Universidad Tecnológica Nacional (UTN)",
+      "program": "Experto Universitario en Programación Web Full Stack",
+      "description": "Programa de extensión universitaria que cubre desarrollo front-end y back-end, bases de datos y despliegue, con enfoque práctico en proyectos reales.",
+      "period": "2026"
+    },
+    "freeCodeCamp": {
+      "institution": "freeCodeCamp",
+      "program": "Certificación Responsive Web Design",
+      "description": "Certificación basada en proyectos que cubre HTML semántico, CSS, Flexbox, Grid, accesibilidad y técnicas de diseño responsive.",
+      "period": "2026"
+    },
+    "ifts16": {
+      "institution": "IFTS N.º 16",
+      "program": "Tecnicatura Superior en Análisis de Sistemas",
+      "description": "Tecnicatura de tres años que abarca fundamentos de programación, bases de datos, análisis y diseño de sistemas, y metodología de proyectos de software.",
+      "period": "2021 — 2023"
+    },
+    "codoACodo": {
+      "institution": "Codo a Codo",
+      "program": "JavaScript Front-End",
+      "description": "Programa de capacitación gratuito del GCBA enfocado en JavaScript, manipulación del DOM y construcción de interfaces responsive desde cero.",
+      "period": "2022"
+    },
+    "baMultiplica": {
+      "institution": "BA Multiplica",
+      "program": "Excel Avanzado",
+      "description": "Capacitación práctica en funciones avanzadas de planillas de cálculo, tablas dinámicas y herramientas de análisis de datos para uso profesional.",
+      "period": "2022"
+    }
+  }
+},
+  "setUp":{
+    "title":"Mi setup",
+    "description":"Mi entorno de trabajo ",
+    "setup": {
+      "title": "🖥 Mi setup",
+      "os": "Sistema operativo",
+      "desktop": "Entorno gráfico",
+      "cpu": "Procesador",
+      "gpu": "Gráfica",
+      "ram": "Memoria RAM",
+      "terminal": "Terminal",
+      "editor": "Editor",
+      "workflow": "Workflow"
+    }
+  }
+}
